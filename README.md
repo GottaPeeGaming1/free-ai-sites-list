@@ -88,3 +88,6 @@ A list of the best sites that offer AI models for completely free!
 - Seed 2.1 Turbo
 - Seed 2.0
 
+
+# [Request a new site!](https://forms.gle/5jxm7fntsAStWR7J9)
+### Help get this list starting by submitting site you made or found! We can't add more without you!
