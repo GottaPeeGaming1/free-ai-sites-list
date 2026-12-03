@@ -1,2 +1,90 @@
-# free-ai-sites-list
+# Best FREE AI sites
 A list of the best sites that offer AI models for completely free!
+-
+### 1. [Together AI](https://chat.together.ai/)
+- **Models:**
+- GLM-5.3
+- GLM-5.3-Flash
+- GLM-5.2
+- Kimi K3.1 Pro
+- MiniMax-M3.1-Flash
+- DeepSeek V4.1 Flash (1017)
+- DeepSeek V4.1 Flash
+- DeepSeek V4 Pro (0813)
+- GPT OSS 120B
+- Muse Spark Open 816B A42B
+- Muse Glimmer 30B
+- Qwen 3.5 9B
+- Flux.2 Pro
+- Flux.2 Flex
+- Flux.2 Dev
+- Nano Banana Pro
+- Nano Banana
+- Flux Pro
+- Flux Kontext [Pro]
+
+### 2. [AI Free Forever](https://aifreeforever.com/)
+- **Models:**
+- Claude Haiku 5.5
+- GPT 5
+- DeepSeek V4
+- Kimi K2.6
+- GPT-5 Mini
+- DeepSeek V3.2
+- GPT 5.4
+- GPT-5.4 mini
+- GPT-5.6 Luna
+- GPT-6 Luna
+- Gemini 3.1
+- Grok 4
+- Qwen3.7
+- Meta Llama 3.1
+- Microsoft Phi-4
+- GPT 5 nano
+- GPT 4.1
+- GPT-OSS
+- GPT-OSS 20B
+- Gemini 3
+- Claude Haiku 4.5
+- GLM 5.2
+- GLM 5.3 Flash
+- Mistral Nemo
+- Ministral 3 8B
+- MiMo V2.6 Flash
+- Gemma 4
+- MiniMax M3.1 Flash
+- Nex-N2.5-Pro
+- Granite 4.2 8B
+- GLM 4.7 Flash
+- Llama 4 Scout
+- Gemma 3 4B
+- Mistral Small 3
+- Command R7B
+- Amazon Nova Lite
+- Llama 3.2 1B
+- GPT-6 Luna Pro
+- GLM 5.3
+- Qwen3.7 Plus
+- MiniMax M2.7
+- Mistral Small 4
+- Qwen3.5-9B
+- GLM 4.6V
+- DeepSeek V3.1
+- Reka Flash 3
+- DeepSeek V3
+- GPT-4o mini
+- Qwen 3.6
+- Qwen 3.8
+- Qwen 3.5
+- Gemini 3.5 Flash
+- Claude Fable 5.1
+- GOT-6.1 Terra
+- Pixtral Large 2502
+- Mistral Large 4
+- Muse Ember
+- Muse Glimmer
+- Gemini 4 Carbon
+- Gemini 3.8 Flash
+- Seed 2.1 Turbo
+- Seed 2.0
+
